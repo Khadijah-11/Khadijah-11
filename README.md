@@ -16,7 +16,7 @@ Alongside my technical journey, I work as a
 **Virtual Assistant & Customer Support Officer**, where I sharpen communication, workflow organization, and problem-solving — all fueling my transition toward a full **AI/Data Science** career.
 
 ### 🔗 My Portfolio  
-👉 **[https://my-portfolio-opal-three-56.vercel.app/](https://khadija-tagui.vercel.app/)**  
+👉 **([https://khadija-tagui.vercel.app/])**  
 
 ---
 
